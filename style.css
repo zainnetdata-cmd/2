@@ -1,0 +1,3 @@
+body { font-family: Arial, sans-serif; background:#0d1117; color:#eee; padding:20px; }
+h1 { color:#00c2ff; } button { padding:10px 20px; border:none; border-radius:8px; background:#00c2ff; color:#000; font-weight:bold; cursor:pointer; }
+#results { margin-top:20px; }
